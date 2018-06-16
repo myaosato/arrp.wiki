@@ -109,4 +109,6 @@ ARRP> (index-of "arrp" "r")
 1
 ARRP> (last-index-of "arrp" "r")
 2
+ARRP> (concat "ar" "rp")
+arrp
 ```
